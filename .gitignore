@@ -4,3 +4,6 @@
 pics
 input*txt*
 test*txt*
+/target/
+**/target/
+.direnv

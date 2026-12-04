@@ -1,0 +1,12 @@
+[package]
+name = "aoc-bootstrap"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+chrono = "0.4"
+ureq = "2"
+
+[workspace]
+# shortcut: only 2026 days are linked; update this glob for the next year.
+members = ["2026/*"]
